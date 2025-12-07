@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<label for="">Name</label> <br>
+<input type="text" id="enterName"> <br>
+<label for="">Password</label> <br>
+<input type="number" id="enterPass">
+<br>
+<button type="button" onclick="login()">login</button>
+<div id="res"></div>
+    <script>
+        function login(){
+        let a = document.getElementById("enterName").value;
+        let b = document.getElementById("enterPass").value;
+
+        let name = "admin";
+        let pass = "1111";
+
+        if (a === name && b === pass){
+           document.getElementById("res"). innerHTML = "correct name and password";
+        } else if(a === name || b === pass){ 
+            document.getElementById("res"). innerHTML = "one input field is correct Try Again"
+        } else{
+            document.getElementById("res"). innerHTML = "Name and password is incorrect";
+        }
+    }
+    </script>
+</body>
+</html>

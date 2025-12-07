@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        // simple function
+        function fName(){
+            document.write("Simple Function <br>");
+        }
+        
+        fName();
+
+        // parameeter Function
+        function id(name="farooq", cast="buriro"){
+            document.write(name, cast );
+        }
+        
+        id("Abdullah", "Khan <br>"); // agr yha hum kuch nhi likhe ge phr bhi farooq buriro show hoga jo hum ne apne function k andar likhe h parameter k sath default
+        id("Yasir", "Lashari <br>"); // agr yha hum kuch nhi likhe ge phr bhi farooq buriro show hoga jo hum ne apne function k andar likhe h parameter k sath default
+
+
+        // return statment 
+
+        function sum(a,b){
+            return a + b;
+        }
+
+      document.write(sum(3, 3) + "<br>");
+      document.write(sum(500,320));
+
+
+    </script>
+</body>
+</html>

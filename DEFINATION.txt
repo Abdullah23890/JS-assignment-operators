@@ -1,0 +1,40 @@
+ --- Assignment Operator ---
+
+value store karta ha
+Assignment operator variable ki value ko update karta h
+right side ki value ko left side k variable mn dall deta h
+
+let a = 5;
+a = a + 3;
+console.log(a) 
+
+isi trh hum + - * / ** kar skhte h
+
+ --- Comparision Operator ---
+
+==    check karta h srf value ko
+===   check karta h value ko bhi or data type ko bhi
+!=    check karta h do values barabar tu nhi h
+!==   check karta h value ko bhi or data type ko bhi same tu nhi h
+>     check karta h greater than ko
+<     check karta h less than ko
+>=    check karta h k greater h ya us k barabar
+<=    check karta h lessthan h ys us k barabar
+
+ --- Logical Operator ---
+
+&&  dono values ko check karta h k agr true h tu result true deta h jaise login karna ho database mn store ho data
+||  dono values mn se koi aik shi ho tu result true deta h
+!   aik shi value ko false karta ho
+
+ --- Function ---
+
+kisi code ko multiple bar use karna ho tu function bana lete h
+
+ --- Function Parameter ---
+
+Function parameter value ko function k andar print karwata h or value leta ha 
+
+ --- Function Return Statment ---
+
+Function Return Value ko bahr behjta h or value deta h or jha ise print karwaoo
